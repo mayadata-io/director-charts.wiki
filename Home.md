@@ -1,1 +1,2 @@
-Welcome to the director-charts wiki!
+# Release Notes
+
