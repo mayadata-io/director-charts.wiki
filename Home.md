@@ -1,4 +1,5 @@
 ## Release Notes
+* [1.6](https://github.com/mayadata-io/director-charts/wiki/1.6-(Athena))
 * [1.5](https://github.com/mayadata-io/director-charts/wiki/1.5-(Morpheus))
 * [1.4](https://github.com/mayadata-io/director-charts/wiki/1.4-(Iris))
 * [1.3](https://github.com/mayadata-io/director-charts/wiki/1.3-(Kotys))
