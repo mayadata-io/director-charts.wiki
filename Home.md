@@ -1,4 +1,5 @@
 ## Release Notes
+* [1.7](https://github.com/mayadata-io/director-charts/wiki/1.7-(Cupid))
 * [1.6](https://github.com/mayadata-io/director-charts/wiki/1.6-(Athena))
 * [1.5](https://github.com/mayadata-io/director-charts/wiki/1.5-(Morpheus))
 * [1.4](https://github.com/mayadata-io/director-charts/wiki/1.4-(Iris))
